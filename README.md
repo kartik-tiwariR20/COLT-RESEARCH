@@ -1,171 +1,168 @@
-# Data Selection for Scalar Linear Regression
+# Sharp Bounds for Weighted Data Selection in Scalar Linear Regression
 
-*Research brief for a project motivated by Question 2 of the COLT 2025 open problem.*
+*Research proposal motivated by Question 2 of the COLT 2025 open problem on data selection for regression.*
 
-Suppose you have a dataset with many labeled examples, but your learner can train on only a few. You get to choose those examples and decide how much weight each one gets during training. How close can the resulting model come to the fit obtained from all the data?
+## Research question
 
-This project studies that question for **one numerical output**, **five or more features**, and **weighted least squares**. The proposed starting point is to keep at most **six of seven examples** in **five dimensions**, where all seven examples have nearly equal leverage. The goal is to find a smaller worst-case loss ratio than the unrestricted value of **11/5**, or show that even this restriction allows the same worst-case ratio.
+**How much does balanced leverage improve the best worst-case guarantee when we train on a small weighted subset?**
 
-## 1. The problem in plain words
+We study least squares with one numerical output and $d$ features. A selector sees all $N=d+2$ rows, chooses at most $n=d+1$ of them, and assigns training weights. The model is graded on all $N$ rows. We start with **five features, seven available rows, six selected rows, and equal leverage**.
 
-A feature is an input used to make a prediction. For example, a model that predicts house prices might use floor area, age, distance from the city center, number of rooms, and lot size. That gives five features and one output, the price. A linear model multiplies each feature by a learned coefficient and adds the results.
+The central goal is to find the **sharp constant** for this case and explain which datasets force it. The same formulation gives an exact answer for even $d$ and a strict improvement under equal leverage for odd $d$. The open goal for this project is to close the odd-dimensional gap and determine how the answer changes when the leverages are allowed to differ.
 
-The selector sees every feature and every recorded output. It picks a small set of original rows and gives each selected row a positive training weight. The learner fits a linear model by minimizing weighted squared prediction errors on those rows. We then grade the fitted model on **all** the original rows, with equal weight per row. The comparison is with the best linear model on that same full dataset. The research question concerns how much learning quality a small set of original examples can preserve. [COLT 2025 open-problem note](https://proceedings.mlr.press/v291/hanneke25e.html)
+## 1. The problem from the beginning
 
-For example, take two rows with feature value 1 and outputs 1 and 3. The full-data fit predicts 2 and has average squared error 1. If you can keep only one row, the fit predicts either 1 or 3. Both choices have average squared error 2 on the original data, for a ratio of 2. Doubling the selected row’s training weight leaves its fitted prediction unchanged. With both rows and equal weights, the ratio is 1.
+Imagine predicting house prices from five features, such as floor area, age, room count, lot size, and distance to the city center. Each house is a row. The price is the single output. Linear regression learns one coefficient per feature and adds the products of features and coefficients to make its prediction. It measures error by squaring the difference between each prediction and the recorded price.
 
-A **constant** here is a guarantee on that ratio. A constant of 1.4 means the selector can get the learner’s full-data error down to 1.4 times the best available error, or arbitrarily close when the infimum is approached by a sequence of weights. A **sharp** constant also has a matching hard example or a family of examples approaching the bound. The evaluation is performed on a fixed dataset, so the ratio measures how well the subset preserves the full-data fit.
+Suppose we can see every house and its price, but the learner can train on only a few houses. We choose which rows to keep and how much each selected row counts during training. Once the learner fits a model, we calculate its average squared error on **all** the original houses. We compare that number with the smallest average squared error any linear model can achieve on the full dataset.
 
-## 2. What has already been done
+For example, take two rows with feature value 1 and outputs 1 and 3. Training on both leads to prediction 2 and average squared error 1. Training on either row alone leads to a prediction of 1 or 3 and average squared error 2. The best one-row selection therefore has loss ratio 2.
 
-Hanneke, Moran, Shlimovich, and Yehudayoff established the basic guarantees and asked what happens in the middle. Write $d$ for the number of features and $n$ for the maximum number of examples the selector may keep. [Data Selection for ERMs, COLT 2025](https://proceedings.mlr.press/v291/hanneke25a.html) · [Open-problem note, Question 2](https://proceedings.mlr.press/v291/hanneke25e.html)
+The selector gets its best choice **for each dataset**. We then look for the dataset on which even that best choice does worst. A sharp constant needs two proofs. An **upper bound** works for every dataset in the class. A **lower bound** gives a dataset, or a family of datasets, for which every permitted selection incurs that much loss.
 
-| Budget | Unrestricted worst-case ratio | What it means |
-| --- | --- | --- |
-| $n<d$ | Unbounded | Too few selected rows can leave essential feature directions undetermined. |
-| $n=d$ | $d+1$ | A suitable basis of rows gives a finite guarantee, and some datasets reach it. |
-| $d<n<2d$ | Depends on $d$ and $n$ | The original open question asks for the exact constant at each budget in this range. |
-| $nge 2d$ | $1$ | Suitable training weights on at most $2d$ rows recover the full-data optimum. |
+## 2. What previous work establishes
 
-Two ideas explain the original guarantees. **Volume sampling** favors sets of rows that span a large volume in feature space. At budget $d$, its expected squared-error bound implies that at least one set attains the guarantee. At budget $2d$, a geometric result due to **Steinitz** lets the selector retain enough rows to balance the gradients at the full-data optimum and preserve the feature span. [Reverse Iterative Volume Sampling for Linear Regression](https://jmlr.org/papers/v19/17-781.html) · [Data Selection for ERMs, Theorem 8](https://proceedings.mlr.press/v291/hanneke25a.html)
+Hanneke, Moran, Shlimovich, and Yehudayoff studied selection followed by the minimum-norm least-squares learner. With fewer than $d$ rows, the worst-case ratio is unbounded. With $d$ rows it is $d+1$. With at least $2d$ rows it is 1. Their COLT 2025 open problem asks for the exact ratio at intermediate budgets $d<n<2d$. At budget $d$, volume sampling gives the upper bound. At budget $2d$, a geometric result due to Steinitz allows a weighted subset to balance the full-data gradients and preserve the feature span. [Data Selection for ERMs](https://proceedings.mlr.press/v291/hanneke25a.html) · [Open Problem: Data Selection for Regression Tasks](https://proceedings.mlr.press/v291/hanneke25e.html) · [Reverse Iterative Volume Sampling for Linear Regression](https://jmlr.org/papers/v19/17-781.html)
 
-**Follow-up results.** Zhang’s 2026 preprint, version 2, gives the exact unrestricted ratios $F_w(3,4)=5/3$, $F_w(4,5)=2$, $F_w(4,6)=3/2$, and $F_w(d,2d-1)=1+1/d$. It constructs lower bounds for every intermediate budget by splitting feature space into independent blocks. The lower bound is sharp within that family. [Zhang, Exact Risk Ratios for Weighted Data Selection in Linear Regression, v2](https://arxiv.org/html/2608.28007v2)
+Zhang's 2026 preprint gives exact constants at several intermediate budgets and constructs lower bounds from independent blocks of features. A block of dimension $a$ contains $a+1$ rows that form a simplex, meaning that the rows span $a$ directions and that any $a$ of them form a basis. A full block can preserve its original fit. If we keep only $a$ rows, the learner interpolates those rows and can incur extra error on the omitted one. Zhang also gives a convex-hull description of the fits available on a fixed set of $d+1$ rows. [Zhang, Exact Risk Ratios for Weighted Data Selection in Linear Regression, v2](https://arxiv.org/html/2608.28007v2)
 
-Liu and Wang’s 2026 preprint reports $F_w(5,6)=11/5$ and the law $F_w(d,n)=3-n/d$ for $lceil 3d/2
-ceille nle 2d-1$. Their evaluation model also allows arbitrary positive weights on the full dataset, which includes the equal-weight setting here. In five dimensions the law gives $F_w(5,8)=7/5$ and $F_w(5,9)=6/5$. A budget of seven selected rows in five dimensions lies outside that law. For this budget, the block lower bound gives $F_w(5,7)ge 8/5$, and the six-example result gives $F_w(5,7)le 11/5$ by monotonicity in the budget. [Liu and Wang, Weighted Data Selection: Sharp Upper-Half and Five-Dimensional Laws, Theorems 1–2 and Proposition 3](https://arxiv.org/html/2610.00101)
+Liu and Wang's 2026 preprint gives the exact unrestricted ratio **$11/5$ for five features and a budget of six**, and the law $3-n/d$ for $lceil 3d/2
+ceille nle 2d-1$. The seven-row lower-bound construction for the five-dimensional result has a three-dimensional block with four rows and a two-dimensional block with three rows. Its largest leverage in the uniform-evaluation formulation is $3/4$, while the mean leverage is $5/7$. [Liu and Wang, Theorems 1–2](https://arxiv.org/html/2610.00101) · [Zhang, uniform-evaluation construction in Appendix C](https://arxiv.org/html/2608.28007v2)
 
-## 3. Mathematical formulation
+## 3. Mathematical model
 
-### The dataset, the learner, and the score
-
-Let $D=((x_i,y_i))_{i=1}^N$ be an indexed dataset, where $x_iinmathbb R^d$ is a feature vector and $y_iinmathbb R$ is its scalar output. Stack the feature rows $x_i^	op$ into the $N	imes d$ matrix $X$ and the outputs into the vector $y$. The model predicts $x_i^	op w$, where $winmathbb R^d$. An intercept can be included as one of the feature columns.
-
-The full-data loss and its optimum are
+A full-column-rank matrix $Xinmathbb R^{N	imes d}$ holds the feature rows $x_i^	op$. The vector $yinmathbb R^N$ holds their scalar outputs. The full-data loss and its minimum are
 
 $$
-L_D(w)=rac{1}{N}sum_{i=1}^N(x_i^	op w-y_i)^2,
-qquad
-L_D^star=min_{winmathbb R^d}L_D(w).
+L_D(w)=rac{1}{N}sum_{i=1}^N(x_i^	op w-y_i)^2,qquad
+L_D^star=min_w L_D(w).
 $$
 
-The selector chooses weights $q_ige0$ that sum to one and have at most $n$ positive entries. The indices with positive weights are the **support**. Write $widehat w(q)$ for the minimizer of
+We choose $q_ige0$ with $sum_i q_i=1$ and at most $n$ positive entries. Write $widehat w(q)$ for the minimum-Euclidean-norm minimizer of $sum_i q_i(x_i^	op w-y_i)^2$. The minimum-norm rule resolves ties when the selected features span fewer than $d$ directions. For $L_D^star>0$ define
 
 $$
-sum_{i=1}^N q_i(x_i^	op w-y_i)^2
+R_D(n)=inf_{substack{q_ige0, sum_iq_i=1\
+                         |operatorname{supp}(q)|le n}}
+rac{L_D(widehat w(q))}{L_D^star}.
 $$
 
-with the smallest Euclidean norm $lVert w
-Vert_2$. This is the **minimum-norm empirical risk minimizer**, or minimum-norm ERM. The tie-breaking rule matters when the selected feature vectors do not span the parameter space. For example, if the selected examples only depend on the first coefficient, the learner sets the remaining coefficients to zero.
+We use an infimum so that a sequence of selections with different positive weights can approach the best ratio. If the full-data loss is zero, selecting a basis of the full feature span gives an exact fit in our budget range.
 
-For $L_D^star>0$, the ratio for the best selection and the unrestricted worst-case constant are
+### Leverage and the constant we want
 
-$$
-R_D(n)=
-inf_{substack{q_ige0, sum_i q_i=1\
-                 |operatorname{supp}(q)|le n}}
-rac{L_D(widehat w(q))}{L_D^star},
-qquad
-F_w(d,n)=sup_D R_D(n).
-$$
+The leverage of row $i$ is $h_i=x_i^	op(X^	op X)^{-1}x_i$. The scores lie in $[0,1]$ and sum to $d$. A bound of $max_i h_ilemu d/N$ limits every leverage to $mu$ times the average. At $mu=1$, all rows have equal leverage. Leverage only depends on $X$. A **residual** is the difference between an output and its full-data prediction, so it also depends on $y$.
 
-The **infimum** permits a sequence of weight choices whose scores approach the best value. This matters because a minimum-norm solution can jump when weights go to zero and the selected design loses rank. The **supremum** asks for the worst possible ratio, including values that can be approached by a sequence of datasets. When $L_D^star=0$, the usual convention gives ratio 1 for an exact fit and infinity for a positive loss. In our budget range $nge d$, selecting a basis of the feature span preserves a zero-loss fit.
-
-### Leverage
-
-For a full-column-rank $X$, row $i$ has leverage
+We hold $N=d+2$ and $n=d+1$ fixed and study
 
 $$
-h_i=x_i^	op(X^	op X)^{-1}x_i.
+C_d(mu)=
+sup_{substack{Xinmathbb R^{(d+2)	imes d}, operatorname{rank}X=d\
+                L_D^star>0, max_i h_ilemu d/(d+2)}}
+R_D(d+1).
 $$
 
-Leverage measures how much of the feature geometry a row carries. It uses the features alone. A row can have small leverage and still have a large prediction error. Each $h_i$ lies in $[0,1]$, and the scores sum to $d$, so their average is $d/N$. The normalized bound
+The sharp value $C_5(1)$ is our first theorem target. The known seven-row example has maximum leverage $(21/20)(5/7)$ and gives $C_5(mu)=11/5$ for $muge21/20$. Our baseline below gives $C_5(1)<11/5$, so the behavior between $1$ and $21/20$ is a concrete follow-up question.
 
-$$
-max_i h_ile mu,rac{d}{N},qquad muge1
-$$
+### Why fix the original dataset size?
 
-says that no row carries more than $mu$ times the average leverage. At $mu=1$, all rows have exactly the same leverage. Rank-deficient datasets can be treated on their feature span using a pseudoinverse and the observed rank, but the proposed first problem uses full column rank.
+We can split any row $(x_i,y_i)$ into $m_i$ copies of $(x_i/sqrt{m_i},y_i/sqrt{m_i})$. The copies have the same total squared loss as the original row, and their training weights can be combined back into one effective weight. Every attainable fit and its full-data loss ratio are preserved. Each copy has leverage $h_i/m_i$. By choosing the copy counts approximately proportional to the original leverages, any normalized cap with $mu>1$ can be met if $N$ is free to grow.
 
-### How geometry and prediction errors enter the ratio
+Even exact equality allows the seven-row hard case to survive if $N$ can grow: split each of the four rows with leverage $3/4$ into nine copies and each of the three rows with leverage $2/3$ into eight copies. The resulting 60 rows all have leverage $1/12$. The six-row budget still has ratio $11/5$. This is why the main question controls the original dataset size as well as the selected size.
 
-Let $w^star$ minimize $L_D$, and let $r=y-Xw^star$ be the vector of full-data residuals. The normal equations give $X^	op r=0$. Expanding the squared loss gives
+## 4. Why two residual dimensions make the project tractable
+
+Let $w^star$ be the full-data fit and $r=y-Xw^star$ its residual vector. The normal equations $X^	op r=0$ place $r$ in the space perpendicular to all columns of $X$. The prediction change and the residual satisfy
 
 $$
 rac{L_D(w)}{L_D^star}
 =1+rac{lVert X(w-w^star)
 Vert_2^2}{lVert r
+Vert_2^2}.
+$$
+
+With $N=d+2$, the space perpendicular to the columns has **two dimensions**. Choose an $N	imes2$ matrix $B$ with orthonormal columns spanning that space, and let $b_i^	op$ be its $i$th row. Since $BB^	op$ is the orthogonal projection onto the residual space, $lVert b_i
+Vert_2^2=1-h_i$. At equal leverage, all $b_i$ have length $sqrt{2/N}$. After choosing coordinates so that $r/lVert r
+Vert_2=B(1,0)^	op$, write
+
+$$
+b_i=sqrt{2/N},(cos	heta_i,sin	heta_i)^	op,qquad
+sum_icos(2	heta_i)=sum_isin(2	heta_i)=0.
+$$
+
+Thus the normalized residual energy on row $i$ is $(1+cos(2	heta_i))/N$. This representation specifies the feature space and the response residual from a collection of planar directions.
+
+### A condition for exact recovery
+
+Suppose $r_i
+e0$ for every row and the lines spanned by the $b_i$ are all distinct. Orient each $b_i$ by the sign of $r_i$, so the oriented vectors lie in the same open half-plane. Omit a row $j$ at one end of their angular ordering. There is a vector $sinmathbb R^2$ perpendicular to $b_j$ whose inner product with every other oriented row is positive. The remaining weights $q_ipropto b_i^	op s/r_i$ are positive, and $operatorname{diag}(q)r$ belongs to the residual space. The weighted normal equations therefore hold at $w^star$. Omitting $j$ preserves rank because $h_j<1$, so the selected learner returns $w^star$ exactly.
+
+This explains why random continuous feature matrices can miss the hard cases. The search should directly include **repeated residual directions** and **zero residuals**. Very small positive weights may also matter near these configurations.
+
+## 5. Baseline guarantees worked out for this proposal
+
+The following bounds are derived here to guide the project. The exact odd-dimensional constant and the optimal leverage-dependent bound are the research targets.
+
+### A universal bound and an exact even-dimensional benchmark
+
+Deleting row $i$ and fitting the rest with equal training weights gives the loss ratio
+
+$$
+1+rac{h_i r_i^2}{(1-h_i)^2lVert r
 Vert_2^2}
-quad	ext{when }r
-e0.
+qquad (h_i<1).
 $$
 
-Thus the excess above 1 is the squared change in predictions divided by the original squared residual. A convenient coordinate change, called **whitening**, makes the full-data feature geometry the identity. Put $G=X^	op X$, $u_i=G^{-1/2}x_i$, $
-ho_i=r_i/lVert r
-Vert_2$, and $z=G^{1/2}(w-w^star)/lVert r
-Vert_2$. Then
+This follows from the rank-one update to the normal equations after deletion. A zero-leverage row can be omitted with no change to the fit. Otherwise, if the smallest deletion excess is $t$, then $r_i^2/lVert r
+Vert_2^2ge t(1-h_i)^2/h_i$ for every $h_i<1$. Summing and applying convexity to $(1-h)^2/h$ gives $tle d/(N-d)^2=d/4$.
+
+For even $d$, take two independent simplex blocks, each of dimension $d/2$. Each block has $d/2+1$ rows, identical residuals within the block, and half the total residual energy. The rows all have equal leverage. A full-rank support with only $d+1$ rows leaves at least one block with only $d/2$ rows. Those rows are forced to interpolate, adding excess ratio $(d/2)/2=d/4$ from the missing block row. A large linear term in the labels rules out improvements from rank-deficient supports, as described below. Therefore **$C_d(mu)=1+d/4$ for even $d$ and every $muge1$**. This provides exact checks at $d=6$ and $d=8$.
+
+### A strict odd-dimensional improvement at equal leverage
+
+For odd $N=d+2$, let $delta_N=2sqrt N/(N^2-1)$. At least one row has $cos(2	heta_i)le-delta_N$. Otherwise the cosine sum would put every cosine in $(-delta_N,(N-1)delta_N)$, so every sine would have magnitude strictly greater than $(N-1)/(N+1)$. At least $(N+1)/2$ sines have the same sign. Their absolute sum would exceed $(N-1)/2$, more than the other sines could cancel.
+
+Deleting the resulting row yields
 
 $$
-sum_i u_i u_i^	op=I_d,qquad
-sum_i 
-ho_i u_i=0,qquad
-sum_i 
-ho_i^2=1,qquad
-h_i=lVert u_i
-Vert_2^2.
+C_d(1)le 1+rac d4left(1-rac{2sqrt{d+2}}{(d+2)^2-1}
+ight)
+qquad(d	ext{ odd}).
 $$
 
-The ratio becomes $1+lVert z
-Vert_2^2$, and the selected objective is proportional to $sum_i q_i(u_i^	op z-
-ho_i)^2$. For a full-rank support, this is an equivalent way to find the unique learner output. For a rank-deficient support, the tie must still be broken by minimizing $lVert w^star+lVert r
-Vert_2G^{-1/2}z
-Vert_2$ in the original parameter coordinates.
+In five dimensions this is about **$2.1122$**, below $11/5$. The bound uses equal weights on the retained rows. Finding the sharp weighted constant still requires accounting for all other weight choices. This strict improvement also persists for some interval $mu>1$. The set of orthonormal residual frames and unit residual directions is compact, and the best deletion bound is continuous when all leverages are bounded away from 1. This argument gives existence of an interval. Determining its size or the full function $C_5(mu)$ remains a target.
 
-A full-rank support recovers the full fit exactly if it has positive weights satisfying $sum_i q_i
-ho_i u_i=0$. This gives a concrete proof strategy. Look for rows whose residual-weighted feature vectors balance exactly, or show that the learner’s fitted prediction stays close when exact balance requires too many rows.
+### A seven-row lower bound that covers all training weights
 
-## 4. Why the full dataset size matters
+For $d=5$, take the rows of $B$ to be $sqrt{2/7}$ times three copies of $(1,0)$, two copies of $(1/sqrt8,sqrt{7/8})$, and two copies of $(1/sqrt8,-sqrt{7/8})$. The columns are orthonormal, all leverages equal $5/7$, and the unit residual $r=B(1,0)^	op$ has $r_i^2ge1/28$ for every row.
 
-A cap on individual leverage can be met by splitting rows. Replace row $(x_i,y_i)$ by $m_i$ copies of $(x_i/sqrt{m_i},y_i/sqrt{m_i})$. Their squared losses sum to the original row’s squared loss at every $w$. The new average has a different denominator, but the loss ratio stays the same. Any selected copies can be merged into the original row with an effective training weight, and an original weighted selection can be recreated with one copy per selected row. Weight normalization only rescales the objective. The set of attainable learner outputs and the best ratio therefore stay the same.
+For a selection omitting row $j$, write $e=y-Xwidehat w$ for the fitted residual. Weighted stationarity says $operatorname{diag}(q)e=B s$ for some $sinmathbb R^2$, with $b_j^	op s=0$. For a support of six, at least one retained row $i$ has the same direction as $j$. It must satisfy $e_i=0$. Consequently the prediction change $p=X(widehat w-w^star)$ has $p_i=r_i$. Because $p$ is in the feature space, $p_i^2le h_ilVert p
+Vert_2^2$. The resulting excess ratio is at least $(1/28)/(5/7)=1/20$. A smaller full-rank selection can be approximated by a six-row selection with extra weights tending to zero, so the same lower bound applies.
 
-Each copy has leverage $h_i/m_i$. A large common number of copies per row makes every leverage arbitrarily small in absolute terms. For the normalized cap, choose $m_i=max{1,lceil T h_i/d
-ceil}$ for a large integer $T$. The new size $N'=sum_i m_i$ lies between $T$ and $T+N$. Each copy has leverage at most $d/T$, so its leverage divided by the new average $d/N'$ is at most $1+N/T$. Consequently, **for any fixed $mu>1$, the normalized cap alone leaves the unrestricted worst-case ratio unchanged when $N$ is free**. This argument uses indexed datasets that allow repeated rows. The same conclusion for $mu>1$ follows with distinct scaled copies: perturb the positive squared scaling factors slightly while keeping their sum equal to 1 for each original row. Starting with slack in the cap leaves room for the perturbations. Duplicate zero rows can be merged before splitting since their loss is identically zero.
-
-Even exact equality of leverage can preserve the hard case in five dimensions. The seven-row example with two independent simplex blocks of dimensions 3 and 2 has four rows with leverage $3/4$ and three with leverage $2/3$. Split each row of the first block into nine copies and each row of the second into eight. All 60 rows then have leverage $1/12=5/60$, and the ratio at budget six is still $11/5$. The leverages follow because a block with $a+1$ simplex rows in $a$ dimensions has its feature column space orthogonal to the all-ones vector, so its projection matrix has diagonal $a/(a+1)$. [Zhang, Appendix C, uniform-evaluation construction](https://arxiv.org/html/2608.28007v2) · [Liu and Wang, Theorem 2](https://arxiv.org/html/2610.00101)
-
-## 5. What we are trying to find out
-
-### First target — six selected rows from seven
-
-Hold the original dataset size $N$ fixed and define
+To handle rank-deficient supports, choose a feature matrix spanning the space perpendicular to $B$ and labels $y=Xw^star+r$. Take $w^star$ to be a large multiple of a vector outside every proper span of selected feature rows. There are finitely many such spans. Each rank-deficient minimum-norm output lies in its selected row span, so its distance from $w^star$ grows with the scale, uniformly over the weights. The scale leaves the full-data residual and leverages unchanged. It also leaves the excess ratios for full-rank supports unchanged. This gives the starting bracket
 
 $$
-F_{mathrm{lev}}(d,n,N,mu)=
-sup_{substack{D: |D|=N, operatorname{rank}(X)=d, L_D^star>0\
-                 max_i h_ile mu d/N}}
-R_D(n).
+rac{21}{20} le C_5(1)le 1+rac54left(1-rac{sqrt7}{24}
+ight)
+approx 2.1122.
 $$
 
-The initial question is **whether $F_{mathrm{lev}}(5,6,7,mu)<11/5$ for some $1lemu<21/20$, and what the sharp constant is in that regime**. Start at $mu=1$, where each leverage equals $5/7$. Then ask how the best constant changes when small imbalances are allowed.
+The bracket is a starting point for the research. Its width makes the lower-bound search and the use of optimal weights central to the project.
 
-The endpoint $21/20$ comes from the known seven-row hard case. Its largest leverage is $3/4$, or $(3/4)/(5/7)=21/20$ times the average. That case and the unrestricted upper bound together give $F_{mathrm{lev}}(5,6,7,mu)=11/5$ for $muge21/20$. Below that threshold the same seven-row example falls outside the leverage cap. A proof of improvement would still have to control every dataset in the new class, including configurations with interacting feature directions. [Zhang, Appendix C, uniform-evaluation construction](https://arxiv.org/html/2608.28007v2) · [Liu and Wang, Theorem 2](https://arxiv.org/html/2610.00101)
+## 6. Research directions, in order of priority
 
-### How to approach it
+| Priority | Question | Research output |
+| --- | --- | --- |
+| **1. Sharp odd-dimensional bound** | What is $C_5(1)$? Which configurations of residual directions force the highest ratio? Does the pattern extend to odd $d$? | A matching upper bound and hard example, with a structural explanation of the difference between even and odd dimensions. |
+| **2. Sensitivity to leverage imbalance** | How does $C_5(mu)$ change for $1<mu<21/20$? At what cap does the known unrestricted value first become possible? | Explicit leverage-dependent bounds, ideally a sharp transition or a sharp tradeoff. |
+| **3. How much reweighting is needed?** | When the exact fit is available with positive weights, how large must the ratio of largest to smallest positive weight be? What happens when that ratio is bounded? | A quantitative result connecting the geometry of nearly repeated residual directions to the benefit of reweighting. |
 
-1. **Find a baseline upper bound.** With seven original examples and a budget of six, there are seven ways to omit one row. Compare the full-data errors of the resulting unweighted fits first. These fits are feasible weighted selections and give useful upper bounds. Then ask what the freedom to reweight the remaining six rows buys.
-2. **Use the small dimension left over after fitting.** For $N=7$ and $d=5$, residuals lie in the two-dimensional space orthogonal to the columns of $X$. At equal leverage, the orthogonal projection onto that residual space has diagonal $2/7$. This gives a low-dimensional way to parameterize candidate designs and residuals.
-3. **Search for hard examples.** Start with designs whose leverages are exactly equal, then allow caps just below $21/20$. For each candidate, compare all six-row supports and account for smaller or rank-deficient supports when certifying a lower bound. Equal-weight fits and local weight optimization can guide the search. A lower-bound proof must cover all feasible weights, including limits.
-4. **Prove the upper and lower bounds.** An upper bound gives an allowable weighted selection for every dataset in the class, up to an arbitrarily small tolerance when needed. A lower bound gives one admissible dataset or a limiting family on which every selection pays at least that much. Matching bounds determine the sharp constant.
+The primary project is the first direction. The second uses the same geometry with variable row lengths and a known endpoint. The third is a separate extension of the learner model. It becomes relevant if the analysis shows that extreme weights explain a large part of the gap between equal-weight deletion and optimized selection.
 
-### How this can extend to five or more features
+## 7. Plan for the first tests
 
-If the seven-row case yields a proof, test which parts carry over to $N=d+2$ and $n=d+1$ in higher dimensions. The residual space remains two-dimensional in this family. Larger $N$ and other intermediate budgets can then test how much of the guarantee depends on that structure. Any extension should specify how $N$, the budget, and the leverage cap interact, since allowing unrestricted row splitting can recover the original worst case.
+1. **Build the exact inner benchmark.** For each omitted row $j$, let $T$ be the remaining $d+1$ rows. If $X_T$ has full rank, enumerate its $d$-row bases and their interpolation fits. The closure of the weighted fits on $T$ is the convex hull of those interpolation fits. Minimizing the full-data loss on that hull is a small convex quadratic problem. This covers all reweightings for the support, including limits. Smaller full-rank supports can be approximated by adding rows with tiny weights. [Zhang, Lemma G.2](https://arxiv.org/html/2608.28007v2)
+2. **Verify the benchmarks.** Reproduce the seven-row $11/5$ case, the even-dimensional examples with value $1+d/4$, the distinct-direction exact-recovery condition, and the seven-row equal-leverage lower-bound construction. For lower bounds, handle rank-deficient supports explicitly or use the label translation described above.
+3. **Search by repeated-direction pattern.** Generate planar frames that satisfy the orthonormality and leverage constraints. Search repeated directions and exact zero residuals directly. Compare the best equal-weight deletion with the best convex-hull selection. Record the frame, residual direction, winning support, and which interpolation fits enter the optimal convex combination.
+4. **Turn candidates into proofs.** Numerical search can suggest a worst-case geometry. A sharp lower bound needs an exact or certified evaluation on an admissible instance. A sharp upper bound needs an argument that covers every admissible frame, including repeated directions, zero residuals, and transitions in the optimal support.
 
-The project’s intended result is a theorem for a clearly specified bounded-leverage class, with a matching construction if possible. A smaller constant would quantify the value of balanced leverage at a fixed dataset size. A sharp example retaining the old constant would identify a limit of leverage as a way to predict how well data can be compressed.
-
-## Reading order
-
-1. Hanneke, Moran, Shlimovich, and Yehudayoff (2025). Start with Section 3 and Question 2 for the original problem. [Open Problem: Data Selection for Regression Tasks](https://proceedings.mlr.press/v291/hanneke25e.html)
-2. Hanneke, Moran, Shlimovich, and Yehudayoff (2025). Read the linear regression section and the proof of Theorem 8 for the original guarantees. [Data Selection for ERMs](https://proceedings.mlr.press/v291/hanneke25a.html)
-3. Dereziński and Warmuth (2018). Read the size-$d$ loss bound for the volume-sampling argument. [Reverse Iterative Volume Sampling for Linear Regression](https://jmlr.org/papers/v19/17-781.html)
-4. Zhang (2026). Read the whitening setup, the block lower bounds, and the proof tools for small budgets. [Exact Risk Ratios for Weighted Data Selection in Linear Regression, v2](https://arxiv.org/html/2608.28007v2)
-5. Liu and Wang (2026). Read Theorem 2 and the seven-row sharpness example for the benchmark used in this project. [Weighted Data Selection: Sharp Upper-Half and Five-Dimensional Laws](https://arxiv.org/html/2610.00101)
+The intended paper result is a sharp odd-dimensional guarantee or a structural theorem that reduces the sharp constant to a tractable class of configurations. The five-dimensional case supplies the first test. The parity result, the fixed-size requirement, and the leverage-cap endpoint give a way to explain what any new constant tells us about data selection.
