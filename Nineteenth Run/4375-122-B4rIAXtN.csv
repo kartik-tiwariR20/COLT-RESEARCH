@@ -1,0 +1,61 @@
+dimension,direction,raw_direction,supports_checked,finite_threshold,signal_energy,energy_floor,energy_gap,critical_support
+2,equal spacing,-1;1;-1;1,14,True,1,1,0,3;4
+2,asymmetric group scales,-1;1;-2;2,14,True,5/2,1,3/2,3;4
+2,moment curve,1;2;4;8,14,True,17/2,1,15/2,3;4
+2,integer direction 4,-12;10;6;6,14,False,,1,,1;2
+2,integer direction 5,-15;-15;10;-9,14,False,,1,,3;4
+2,integer direction 6,-14;-1;1;8,14,True,109/49,1,60/49,1;2
+2,integer direction 7,-13;10;1;-5,14,True,565/72,1,493/72,1;2
+2,integer direction 8,-4;1;12;-9,14,True,233/25,1,208/25,3;4
+2,integer direction 9,-12;-5;9;-14,14,True,289/49,1,240/49,3;4
+2,integer direction 10,-9;-6;-11;-3,14,True,73/18,1,55/18,3;4
+3,equal spacing,-1;1;-1;1;0,30,True,1/2,1/2,0,3;4;5
+3,asymmetric group scales,-1;1;-2;2;0,30,True,5/4,1/2,3/4,3;4;5
+3,moment curve,1;2;4;8;16,30,True,1243/10,1/2,619/5,3;4;5
+3,nonzero singleton,-1;1;-1;1;1,30,True,7/10,1/2,1/5,3;4;5
+3,integer direction 5,-15;-10;1;8;-6,30,True,217/250,1/2,46/125,3;4;5
+3,integer direction 6,-12;-7;7;-7;-13,30,True,1097/250,1/2,486/125,3;4;5
+3,integer direction 7,-15;10;15;9;4,30,True,1657/360,1/2,1477/360,1;2;5
+3,integer direction 8,-9;-3;-10;1;13,30,True,1019/120,1/2,959/120,3;4;5
+3,integer direction 9,1;14;-10;8;2,30,True,249/338,1/2,40/169,3;4;5
+3,integer direction 10,6;-15;-14;12;15,30,True,253/210,1/2,74/105,3;4;5
+4,equal spacing,-2;0;2;-2;0;2,62,True,6,6,0,3;4;5;6
+4,asymmetric group scales,-2;0;2;-4;0;4,62,True,15,6,9,3;4;5;6
+4,moment curve,1;2;4;8;16;32,62,True,455,6,449,3;4;5;6
+4,integer direction 4,11;-15;-14;-14;8;1,62,True,1030,6,1024,1;4;5;6
+4,integer direction 5,13;-5;-6;-11;-9;1,62,True,467,6,461,1;4;5;6
+4,integer direction 6,10;4;10;4;14;-10,62,False,,6,,2;4;5;6
+4,integer direction 7,5;-7;4;-3;-2;8,62,True,244,6,238,2;4;5;6
+4,integer direction 8,7;4;-7;-8;7;-8,62,False,,6,,1;2;3;5
+4,integer direction 9,2;8;11;8;-2;4,62,True,139/9,6,85/9,1;4;5;6
+4,integer direction 10,13;14;3;10;-7;-5,62,True,370,6,364,3;4;5;6
+5,equal spacing,-2;0;2;-2;0;2;0,126,True,28/9,28/9,0,3;4;5;6;7
+5,asymmetric group scales,-2;0;2;-4;0;4;0,126,True,70/9,28/9,14/3,3;4;5;6;7
+5,moment curve,1;2;4;8;16;32;64,126,True,109411/27,28/9,109327/27,3;4;5;6;7
+5,nonzero singleton,-2;0;2;-2;0;2;1,126,True,31/9,28/9,1/3,3;4;5;6;7
+5,integer direction 5,13;2;-12;9;-3;6;-10,126,True,4619/81,28/9,4367/81,1;2;3;5;7
+5,integer direction 6,4;6;15;-15;14;-15;-4,126,False,,28/9,,1;2;3;5;7
+5,integer direction 7,10;-9;-6;-13;3;14;-10,126,True,15605/243,28/9,14849/243,1;4;5;6;7
+5,integer direction 8,2;-14;15;-13;5;-9;-14,126,True,973/24,28/9,2695/72,1;2;3;5;7
+5,integer direction 9,-5;8;-2;-8;8;-7;-5,126,True,5896/27,28/9,5812/27,1;2;3;5;7
+5,integer direction 10,-2;11;-2;13;12;-14;0,126,False,,28/9,,2;4;5;6;7
+6,equal spacing,-3;-1;1;3;-3;-1;1;3,254,True,20,20,0,3;4;5;6;7;8
+6,asymmetric group scales,-3;-1;1;3;-6;-2;2;6,254,True,50,20,30,3;4;5;6;7;8
+6,moment curve,1;2;4;8;16;32;64;128,254,True,29555/2,20,29515/2,3;4;5;6;7;8
+6,integer direction 4,9;1;0;-11;10;15;2;-5,254,True,1743/2,20,1703/2,1;4;5;6;7;8
+6,integer direction 5,13;1;-15;-1;1;9;-8;-2,254,True,545/2,20,505/2,1;3;5;6;7;8
+6,integer direction 6,-9;2;7;-3;-9;-9;-10;14,254,False,,20,,1;2;3;4;7;8
+6,integer direction 7,-4;-15;-12;2;-3;14;11;-2,254,True,1635/2,20,1595/2,1;2;3;4;6;7
+6,integer direction 8,6;14;14;14;-7;-7;0;3,254,False,,20,,1;7;8
+6,integer direction 9,14;11;10;2;11;10;12;-10,254,True,823,20,803,1;4;5;6;7;8
+6,integer direction 10,-5;1;9;-10;-14;-8;-1;-7,254,True,1143/2,20,1103/2,1;2;3;4;5;7
+7,equal spacing,-3;-1;1;3;-3;-1;1;3;0,510,True,21/2,21/2,0,3;4;5;6;7;8;9
+7,asymmetric group scales,-3;-1;1;3;-6;-2;2;6;0,510,True,105/4,21/2,63/4,3;4;5;6;7;8;9
+7,moment curve,1;2;4;8;16;32;64;128;256,510,True,6091477/60,21/2,6090847/60,3;4;5;6;7;8;9
+7,nonzero singleton,-3;-1;1;3;-3;-1;1;3;1,510,True,329/30,21/2,7/15,3;4;5;6;7;8;9
+7,integer direction 5,-9;-9;-6;4;-4;-14;2;0;9,510,False,,21/2,,3;4;5;6;7;8;9
+7,integer direction 6,1;10;10;-12;-10;-4;5;-11;0,510,False,,21/2,,1;4;5;6;7;8;9
+7,integer direction 7,-1;-4;7;8;-13;6;-15;-15;-13,510,False,,21/2,,1;2;3;4;5;6;9
+7,integer direction 8,-8;7;9;11;6;14;-5;-15;-14,510,True,74557/240,21/2,72037/240,1;4;5;6;7;8;9
+7,integer direction 9,11;14;0;1;13;-11;9;-7;-10,510,True,5677/6,21/2,2807/3,1;2;5;6;7;8;9
+7,integer direction 10,-8;-5;1;7;-4;3;11;-4;3,510,False,,21/2,,1;2;3;4;6;7;9
