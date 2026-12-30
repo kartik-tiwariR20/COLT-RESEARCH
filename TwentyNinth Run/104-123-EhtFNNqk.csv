@@ -1,0 +1,4 @@
+energy_from,energy_to,winner_inside_interval
+0,5/9,tie
+5/9,5/3,repeated values
+5/3,20,equal spacing
