@@ -1,0 +1,4 @@
+energy_from,energy_to,ratio_intercept,ratio_slope,representative_support
+0,4/9,1,1/2,1;2;3;7
+4/9,28/9,7/6,1/8,1;2;3;4;7
+28/9,4,14/9,0,best full-rank selection
