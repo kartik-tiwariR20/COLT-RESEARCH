@@ -1,0 +1,361 @@
+q,energy,exact_support_ratio,four_formula_ratio,difference,matches,formula_branch,active_support
+0,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+0,1/2,29/24,29/24,0,True,three omissions,1;2;3;4;5;9
+0,7/10,149/120,149/120,0,True,three omissions,1;2;3;4;5;9
+0,1,31/24,31/24,0,True,three omissions,1;2;3;4;5;9
+0,3/2,27/20,27/20,0,True,two omissions,1;2;3;4;5;8;9
+0,4,27/20,27/20,0,True,two omissions,1;2;3;4;5;8;9
+1/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+1/58,1/2,97589/80760,97589/80760,0,True,three omissions,1;2;3;4;5;9
+1/58,7/10,501413/403800,501413/403800,0,True,three omissions,1;2;3;4;5;9
+1/58,1,104323/80760,104323/80760,0,True,three omissions,1;2;3;4;5;9
+1/58,3/2,9087/6730,9087/6730,0,True,two omissions,1;2;3;4;5;8;9
+1/58,4,18179/13460,18179/13460,0,True,two omissions,1;2;3;4;5;8;9
+1/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+1/29,1/2,12211/10104,12211/10104,0,True,three omissions,1;2;3;4;5;9
+1/29,7/10,62743/50520,62743/50520,0,True,three omissions,1;2;3;4;5;9
+1/29,1,13055/10104,13055/10104,0,True,three omissions,1;2;3;4;5;9
+1/29,3/2,22749/16840,22749/16840,0,True,two omissions,1;2;3;4;5;8;9
+1/29,4,11387/8420,11387/8420,0,True,two omissions,1;2;3;4;5;8;9
+3/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+3/58,1/2,97853/80952,97853/80952,0,True,three omissions,1;2;3;4;5;9
+3/58,7/10,502829/404760,502829/404760,0,True,three omissions,1;2;3;4;5;9
+3/58,1,104635/80952,104635/80952,0,True,three omissions,1;2;3;4;5;9
+3/58,3/2,45603/33730,45603/33730,0,True,two omissions,1;2;3;4;5;8;9
+3/58,4,91431/67460,91431/67460,0,True,two omissions,1;2;3;4;5;8;9
+2/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+2/29,1/2,24521/20280,24521/20280,0,True,three omissions,1;2;3;4;5;9
+2/29,7/10,126017/101400,126017/101400,0,True,three omissions,1;2;3;4;5;9
+2/29,1,26227/20280,26227/20280,0,True,three omissions,1;2;3;4;5;9
+2/29,3/2,915/676,915/676,0,True,two omissions,1;2;3;4;5;8;9
+2/29,4,919/676,919/676,0,True,two omissions,1;2;3;4;5;8;9
+5/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+5/58,1/2,98381/81336,98381/81336,0,True,three omissions,1;2;3;4;5;9
+5/58,7/10,505661/406680,505661/406680,0,True,three omissions,1;2;3;4;5;9
+5/58,1,105259/81336,105259/81336,0,True,three omissions,1;2;3;4;5;9
+5/58,3/2,45939/33890,45939/33890,0,True,two omissions,1;2;3;4;5;8;9
+5/58,4,92503/67780,92503/67780,0,True,two omissions,1;2;3;4;5;8;9
+3/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+3/29,1/2,12343/10200,12343/10200,0,True,three omissions,1;2;3;4;5;9
+3/29,7/10,63451/51000,63451/51000,0,True,three omissions,1;2;3;4;5;9
+3/29,1,13211/10200,13211/10200,0,True,three omissions,1;2;3;4;5;9
+3/29,3/2,4617/3400,4617/3400,0,True,two omissions,1;2;3;4;5;8;9
+3/29,4,2331/1700,2331/1700,0,True,two omissions,1;2;3;4;5;8;9
+7/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+7/58,1/2,99173/81912,99173/81912,0,True,three omissions,1;2;3;4;5;9
+7/58,7/10,509909/409560,509909/409560,0,True,three omissions,1;2;3;4;5;9
+7/58,1,106195/81912,106195/81912,0,True,three omissions,1;2;3;4;5;9
+7/58,3/2,46443/34130,46443/34130,0,True,two omissions,1;2;3;4;5;8;9
+7/58,4,94111/68260,94111/68260,0,True,two omissions,1;2;3;4;5;8;9
+4/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+4/29,1/2,24917/20568,24917/20568,0,True,three omissions,1;2;3;4;5;9
+4/29,7/10,128141/102840,128141/102840,0,True,three omissions,1;2;3;4;5;9
+4/29,1,26695/20568,26695/20568,0,True,three omissions,1;2;3;4;5;9
+4/29,3/2,23379/17140,23379/17140,0,True,two omissions,1;2;3;4;5;8;9
+4/29,4,23779/17140,23779/17140,0,True,two omissions,1;2;3;4;5;8;9
+9/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+9/58,1/2,100229/82680,100229/82680,0,True,three omissions,1;2;3;4;5;9
+9/58,7/10,515573/413400,515573/413400,0,True,three omissions,1;2;3;4;5;9
+9/58,1,107443/82680,107443/82680,0,True,three omissions,1;2;3;4;5;9
+9/58,3/2,9423/6890,9423/6890,0,True,two omissions,1;2;3;4;5;8;9
+9/58,4,19251/13780,19251/13780,0,True,two omissions,1;2;3;4;5;8;9
+5/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+5/29,1/2,12607/10392,12607/10392,0,True,three omissions,1;2;3;4;5;9
+5/29,7/10,64867/51960,64867/51960,0,True,three omissions,1;2;3;4;5;9
+5/29,1,13523/10392,13523/10392,0,True,three omissions,1;2;3;4;5;9
+5/29,3/2,23757/17320,23757/17320,0,True,two omissions,1;2;3;4;5;8;9
+5/29,4,12191/8660,12191/8660,0,True,two omissions,1;2;3;4;5;8;9
+11/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+11/58,1/2,101549/83640,101549/83640,0,True,three omissions,1;2;3;4;5;9
+11/58,7/10,522653/418200,522653/418200,0,True,three omissions,1;2;3;4;5;9
+11/58,1,109003/83640,109003/83640,0,True,three omissions,1;2;3;4;5;9
+11/58,3/2,9591/6970,9591/6970,0,True,two omissions,1;2;3;4;5;8;9
+11/58,4,19787/13940,19787/13940,0,True,two omissions,1;2;3;4;5;8;9
+6/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+6/29,1/2,25577/21048,25577/21048,0,True,three omissions,1;2;3;4;5;9
+6/29,7/10,131681/105240,131681/105240,0,True,three omissions,1;2;3;4;5;9
+6/29,1,27475/21048,27475/21048,0,True,three omissions,1;2;3;4;5;9
+6/29,3/2,24219/17540,24219/17540,0,True,two omissions,1;2;3;4;5;8;9
+6/29,4,25119/17540,25119/17540,0,True,two omissions,1;2;3;4;5;8;9
+13/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+13/58,1/2,103133/84792,103133/84792,0,True,three omissions,1;2;3;4;5;9
+13/58,7/10,531149/423960,531149/423960,0,True,three omissions,1;2;3;4;5;9
+13/58,1,110875/84792,110875/84792,0,True,three omissions,1;2;3;4;5;9
+13/58,3/2,48963/35330,48963/35330,0,True,two omissions,1;2;3;4;5;8;9
+13/58,4,102151/70660,102151/70660,0,True,two omissions,1;2;3;4;5;8;9
+7/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+7/29,1/2,13003/10680,13003/10680,0,True,three omissions,1;2;3;4;5;9
+7/29,7/10,66991/53400,66991/53400,0,True,three omissions,1;2;3;4;5;9
+7/29,1,13991/10680,13991/10680,0,True,three omissions,1;2;3;4;5;9
+7/29,3/2,4953/3560,4953/3560,0,True,two omissions,1;2;3;4;5;8;9
+7/29,4,2599/1780,2599/1780,0,True,two omissions,1;2;3;4;5;8;9
+15/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+15/58,1/2,104981/86136,104981/86136,0,True,three omissions,1;2;3;4;5;9
+15/58,7/10,541061/430680,541061/430680,0,True,three omissions,1;2;3;4;5;9
+15/58,1,113059/86136,113059/86136,0,True,three omissions,1;2;3;4;5;9
+15/58,3/2,50139/35890,50139/35890,0,True,two omissions,1;2;3;4;5;8;9
+15/58,4,105903/71780,105903/71780,0,True,two omissions,1;2;3;4;5;8;9
+8/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+8/29,1/2,26501/21720,26501/21720,0,True,three omissions,1;2;3;4;5;9
+8/29,7/10,136637/108600,136637/108600,0,True,three omissions,1;2;3;4;5;9
+8/29,1,28567/21720,28567/21720,0,True,three omissions,1;2;3;4;5;9
+8/29,3/2,5079/3620,5079/3620,0,True,two omissions,1;2;3;4;5;8;9
+8/29,4,5399/3620,5399/3620,0,True,two omissions,1;2;3;4;5;8;9
+17/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+17/58,1/2,107093/87672,107093/87672,0,True,three omissions,1;2;3;4;5;9
+17/58,7/10,552389/438360,552389/438360,0,True,three omissions,1;2;3;4;5;9
+17/58,1,115555/87672,115555/87672,0,True,three omissions,1;2;3;4;5;9
+17/58,3/2,51483/36530,51483/36530,0,True,two omissions,1;2;3;4;5;8;9
+17/58,4,110191/73060,110191/73060,0,True,two omissions,1;2;3;4;5;8;9
+9/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+9/29,1/2,13531/11064,13531/11064,0,True,three omissions,1;2;3;4;5;9
+9/29,7/10,69823/55320,69823/55320,0,True,three omissions,1;2;3;4;5;9
+9/29,1,14615/11064,14615/11064,0,True,three omissions,1;2;3;4;5;9
+9/29,3/2,26109/18440,26109/18440,0,True,two omissions,1;2;3;4;5;8;9
+9/29,4,14067/9220,14067/9220,0,True,two omissions,1;2;3;4;5;8;9
+19/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+19/58,1/2,109469/89400,109469/89400,0,True,three omissions,1;2;3;4;5;9
+19/58,7/10,565133/447000,565133/447000,0,True,three omissions,1;2;3;4;5;9
+19/58,1,118363/89400,118363/89400,0,True,three omissions,1;2;3;4;5;9
+19/58,3/2,10599/7450,10599/7450,0,True,two omissions,1;2;3;4;5;8;9
+19/58,4,23003/14900,23003/14900,0,True,two omissions,1;2;3;4;5;8;9
+1/3,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+1/3,1/2,49/40,49/40,0,True,three omissions,1;2;3;4;5;9
+1/3,7/10,253/200,253/200,0,True,three omissions,1;2;3;4;5;9
+1/3,1,53/40,53/40,0,True,three omissions,1;2;3;4;5;9
+1/3,3/2,57/40,57/40,0,True,three omissions,1;2;3;4;5;6;9
+1/3,4,31/20,31/20,0,True,two omissions,1;2;3;4;5;6;9
+10/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+10/29,1/2,27689/22584,27689/22584,0,True,three omissions,1;2;3;4;5;9
+10/29,7/10,143009/112920,143009/112920,0,True,three omissions,1;2;3;4;5;9
+10/29,1,29971/22584,29971/22584,0,True,three omissions,1;2;3;4;5;9
+10/29,3/2,107043/75280,107043/75280,0,True,two omissions,1;2;3;4;5;6;9
+10/29,4,29017/18820,29017/18820,0,True,two omissions,1;2;3;4;5;6;9
+21/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+21/58,1/2,112109/91320,112109/91320,0,True,three omissions,1;2;3;4;5;9
+21/58,7/10,579293/456600,579293/456600,0,True,three omissions,1;2;3;4;5;9
+21/58,1,121483/91320,121483/91320,0,True,three omissions,1;2;3;4;5;9
+21/58,3/2,17259/12176,17259/12176,0,True,two omissions,1;2;3;4;5;6;9
+21/58,4,4657/3044,4657/3044,0,True,two omissions,1;2;3;4;5;6;9
+11/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+11/29,1/2,14191/11544,14191/11544,0,True,three omissions,1;2;3;4;5;9
+11/29,7/10,73363/57720,73363/57720,0,True,three omissions,1;2;3;4;5;9
+11/29,1,15395/11544,15395/11544,0,True,three omissions,1;2;3;4;5;9
+11/29,3/2,27189/19240,27189/19240,0,True,two omissions,1;2;3;4;5;6;9
+11/29,4,14607/9620,14607/9620,0,True,two omissions,1;2;3;4;5;6;9
+23/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+23/58,1/2,115013/93432,115013/93432,0,True,three omissions,1;2;3;4;5;9
+23/58,7/10,594869/467160,594869/467160,0,True,three omissions,1;2;3;4;5;9
+23/58,1,124915/93432,124915/93432,0,True,three omissions,1;2;3;4;5;9
+23/58,3/2,438819/311440,438819/311440,0,True,two omissions,1;2;3;4;5;6;9
+23/58,4,117361/77860,117361/77860,0,True,two omissions,1;2;3;4;5;6;9
+12/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+12/29,1/2,29141/23640,29141/23640,0,True,three omissions,1;2;3;4;5;9
+12/29,7/10,150797/118200,150797/118200,0,True,three omissions,1;2;3;4;5;9
+12/29,1,31687/23640,31687/23640,0,True,three omissions,1;2;3;4;5;9
+12/29,3/2,22143/15760,22143/15760,0,True,two omissions,1;2;3;4;5;6;9
+12/29,4,5897/3940,5897/3940,0,True,two omissions,1;2;3;4;5;6;9
+25/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+25/58,1/2,118181/95736,118181/95736,0,True,three omissions,1;2;3;4;5;9
+25/58,7/10,611861/478680,611861/478680,0,True,three omissions,1;2;3;4;5;9
+25/58,1,128659/95736,128659/95736,0,True,three omissions,1;2;3;4;5;9
+25/58,3/2,447147/319120,447147/319120,0,True,two omissions,1;2;3;4;5;6;9
+25/58,4,118593/79780,118593/79780,0,True,two omissions,1;2;3;4;5;6;9
+13/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+13/29,1/2,14983/12120,14983/12120,0,True,three omissions,1;2;3;4;5;9
+13/29,7/10,77611/60600,77611/60600,0,True,three omissions,1;2;3;4;5;9
+13/29,1,16331/12120,16331/12120,0,True,three omissions,1;2;3;4;5;9
+13/29,3/2,2823/2020,2823/2020,0,True,two omissions,1;2;3;4;5;6;9
+13/29,4,2983/2020,2983/2020,0,True,two omissions,1;2;3;4;5;6;9
+27/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+27/58,1/2,121613/98232,121613/98232,0,True,three omissions,1;2;3;4;5;9
+27/58,7/10,630269/491160,630269/491160,0,True,three omissions,1;2;3;4;5;9
+27/58,1,132715/98232,132715/98232,0,True,three omissions,1;2;3;4;5;9
+27/58,3/2,456459/327440,456459/327440,0,True,two omissions,1;2;3;4;5;6;9
+27/58,4,120121/81860,120121/81860,0,True,two omissions,1;2;3;4;5;6;9
+14/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+14/29,1/2,30857/24888,30857/24888,0,True,three omissions,1;2;3;4;5;9
+14/29,7/10,160001/124440,160001/124440,0,True,three omissions,1;2;3;4;5;9
+14/29,1,33715/24888,33715/24888,0,True,three omissions,1;2;3;4;5;9
+14/29,3/2,115371/82960,115371/82960,0,True,two omissions,1;2;3;4;5;6;9
+14/29,4,30249/20740,30249/20740,0,True,two omissions,1;2;3;4;5;6;9
+1/2,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+1/2,1/2,149/120,149/120,0,True,three omissions,1;2;3;4;5;9
+1/2,7/10,773/600,773/600,0,True,three omissions,1;2;3;4;5;9
+1/2,1,163/120,163/120,0,True,three omissions,1;2;3;4;5;9
+1/2,3/2,111/80,111/80,0,True,two omissions,1;2;3;4;5;6;9
+1/2,4,29/20,29/20,0,True,two omissions,1;2;3;4;5;6;9
+15/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+15/29,1/2,15907/12792,15907/12792,0,True,three omissions,1;2;3;4;5;9
+15/29,7/10,82567/63960,82567/63960,0,True,three omissions,1;2;3;4;5;9
+15/29,1,17423/12792,17423/12792,0,True,three omissions,1;2;3;4;5;9
+15/29,3/2,29517/21320,29517/21320,0,True,two omissions,1;2;3;4;5;6;9
+15/29,4,15371/10660,15371/10660,0,True,two omissions,1;2;3;4;5;6;9
+31/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+31/58,1/2,129269/103800,129269/103800,0,True,three omissions,1;2;3;4;5;9
+31/58,7/10,671333/519000,671333/519000,0,True,three omissions,1;2;3;4;5;9
+31/58,1,141763/103800,141763/103800,0,True,three omissions,1;2;3;4;5;9
+31/58,3/2,95607/69200,95607/69200,0,True,two omissions,1;2;3;4;5;6;9
+31/58,4,24813/17300,24813/17300,0,True,two omissions,1;2;3;4;5;6;9
+16/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+16/29,1/2,32837/26328,32837/26328,0,True,three omissions,1;2;3;4;5;9
+16/29,7/10,170621/131640,170621/131640,0,True,three omissions,1;2;3;4;5;9
+16/29,1,60083/43880,60083/43880,0,True,two omissions,1;2;3;4;5;6;9
+16/29,3/2,121011/87760,121011/87760,0,True,two omissions,1;2;3;4;5;6;9
+16/29,4,31309/21940,31309/21940,0,True,two omissions,1;2;3;4;5;6;9
+33/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+33/58,1/2,133493/106872,133493/106872,0,True,three omissions,1;2;3;4;5;9
+33/58,7/10,693989/534360,693989/534360,0,True,three omissions,1;2;3;4;5;9
+33/58,1,243587/178120,243587/178120,0,True,two omissions,1;2;3;4;5;6;9
+33/58,3/2,490299/356240,490299/356240,0,True,two omissions,1;2;3;4;5;6;9
+33/58,4,126481/89060,126481/89060,0,True,two omissions,1;2;3;4;5;6;9
+17/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+17/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+17/29,7/10,88231/67800,88231/67800,0,True,three omissions,1;2;3;4;5;9
+17/29,1,3087/2260,3087/2260,0,True,two omissions,1;2;3;4;5;6;9
+17/29,3/2,621/452,621/452,0,True,two omissions,1;2;3;4;5;6;9
+17/29,4,639/452,639/452,0,True,two omissions,1;2;3;4;5;6;9
+35/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+35/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+35/58,7/10,718061/550680,718061/550680,0,True,three omissions,1;2;3;4;5;9
+35/58,1,250451/183560,250451/183560,0,True,two omissions,1;2;3;4;5;6;9
+35/58,3/2,503547/367120,503547/367120,0,True,two omissions,1;2;3;4;5;6;9
+35/58,4,129193/91780,129193/91780,0,True,two omissions,1;2;3;4;5;6;9
+18/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+18/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+18/29,7/10,182657/139800,182657/139800,0,True,three omissions,1;2;3;4;5;9
+18/29,1,12703/9320,12703/9320,0,True,two omissions,1;2;3;4;5;6;9
+18/29,3/2,25527/18640,25527/18640,0,True,two omissions,1;2;3;4;5;6;9
+18/29,4,6533/4660,6533/4660,0,True,two omissions,1;2;3;4;5;6;9
+37/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+37/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+37/58,7/10,743549/567960,743549/567960,0,True,three omissions,1;2;3;4;5;9
+37/58,1,257787/189320,257787/189320,0,True,two omissions,1;2;3;4;5;6;9
+37/58,3/2,517779/378640,517779/378640,0,True,two omissions,1;2;3;4;5;6;9
+37/58,4,132201/94660,132201/94660,0,True,two omissions,1;2;3;4;5;6;9
+19/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+19/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+19/29,7/10,94603/72120,94603/72120,0,True,three omissions,1;2;3;4;5;9
+19/29,1,4088/3005,4088/3005,0,True,two omissions,1;2;3;4;5;6;9
+19/29,3/2,32829/24040,32829/24040,0,True,two omissions,1;2;3;4;5;6;9
+19/29,4,16727/12020,16727/12020,0,True,two omissions,1;2;3;4;5;6;9
+39/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+39/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+39/58,7/10,770453/586200,770453/586200,0,True,three omissions,1;2;3;4;5;9
+39/58,1,53119/39080,53119/39080,0,True,two omissions,1;2;3;4;5;6;9
+39/58,3/2,106599/78160,106599/78160,0,True,two omissions,1;2;3;4;5;6;9
+39/58,4,27101/19540,27101/19540,0,True,two omissions,1;2;3;4;5;6;9
+20/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+20/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+20/29,7/10,196109/148920,196109/148920,0,True,three omissions,1;2;3;4;5;9
+20/29,1,67419/49640,67419/49640,0,True,two omissions,1;2;3;4;5;6;9
+20/29,3/2,135243/99280,135243/99280,0,True,two omissions,1;2;3;4;5;6;9
+20/29,4,34317/24820,34317/24820,0,True,two omissions,1;2;3;4;5;6;9
+41/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+41/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+41/58,7/10,798773/605400,798773/605400,0,True,three omissions,1;2;3;4;5;9
+41/58,1,10955/8072,10955/8072,0,True,two omissions,1;2;3;4;5;6;9
+41/58,3/2,109839/80720,109839/80720,0,True,two omissions,1;2;3;4;5;6;9
+41/58,4,27821/20180,27821/20180,0,True,two omissions,1;2;3;4;5;6;9
+21/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+21/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+21/29,7/10,101683/76920,101683/76920,0,True,three omissions,1;2;3;4;5;9
+21/29,1,17387/12820,17387/12820,0,True,two omissions,1;2;3;4;5;6;9
+21/29,3/2,17427/12820,17427/12820,0,True,two omissions,1;2;3;4;5;6;9
+21/29,4,17627/12820,17627/12820,0,True,two omissions,1;2;3;4;5;6;9
+43/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+43/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+43/58,7/10,828509/625560,828509/625560,0,True,three omissions,1;2;3;4;5;9
+43/58,1,282627/208520,282627/208520,0,True,two omissions,1;2;3;4;5;6;9
+43/58,3/2,566379/417040,566379/417040,0,True,two omissions,1;2;3;4;5;6;9
+43/58,4,143001/104260,143001/104260,0,True,two omissions,1;2;3;4;5;6;9
+22/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+22/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+22/29,7/10,210977/159000,210977/159000,0,True,three omissions,1;2;3;4;5;9
+22/29,1,14359/10600,14359/10600,0,True,two omissions,1;2;3;4;5;6;9
+22/29,3/2,28767/21200,28767/21200,0,True,two omissions,1;2;3;4;5;6;9
+22/29,4,7253/5300,7253/5300,0,True,two omissions,1;2;3;4;5;6;9
+45/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+45/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+45/58,7/10,859661/646680,859661/646680,0,True,three omissions,1;2;3;4;5;9
+45/58,1,291851/215560,291851/215560,0,True,two omissions,1;2;3;4;5;6;9
+45/58,3/2,584547/431120,584547/431120,0,True,two omissions,1;2;3;4;5;6;9
+45/58,4,147193/107780,147193/107780,0,True,two omissions,1;2;3;4;5;6;9
+23/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+23/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+23/29,7/10,109471/82200,109471/82200,0,True,three omissions,1;2;3;4;5;9
+23/29,1,927/685,927/685,0,True,two omissions,1;2;3;4;5;6;9
+23/29,3/2,1485/1096,1485/1096,0,True,two omissions,1;2;3;4;5;6;9
+23/29,4,747/548,747/548,0,True,two omissions,1;2;3;4;5;6;9
+47/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+47/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+47/58,7/10,892229/668760,892229/668760,0,True,three omissions,1;2;3;4;5;9
+47/58,1,301547/222920,301547/222920,0,True,two omissions,1;2;3;4;5;6;9
+47/58,3/2,603699/445840,603699/445840,0,True,two omissions,1;2;3;4;5;6;9
+47/58,4,151681/111460,151681/111460,0,True,two omissions,1;2;3;4;5;6;9
+24/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+24/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+24/29,7/10,227261/170040,227261/170040,0,True,three omissions,1;2;3;4;5;9
+24/29,1,76643/56680,76643/56680,0,True,two omissions,1;2;3;4;5;6;9
+24/29,3/2,153411/113360,153411/113360,0,True,two omissions,1;2;3;4;5;6;9
+24/29,4,38509/28340,38509/28340,0,True,two omissions,1;2;3;4;5;6;9
+49/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+49/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+49/58,7/10,926213/691800,926213/691800,0,True,three omissions,1;2;3;4;5;9
+49/58,1,62343/46120,62343/46120,0,True,two omissions,1;2;3;4;5;6;9
+49/58,3/2,124767/92240,124767/92240,0,True,two omissions,1;2;3;4;5;6;9
+49/58,4,31293/23060,31293/23060,0,True,two omissions,1;2;3;4;5;6;9
+25/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+25/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+25/29,7/10,117967/87960,117967/87960,0,True,three omissions,1;2;3;4;5;9
+25/29,1,19811/14660,19811/14660,0,True,two omissions,1;2;3;4;5;6;9
+25/29,3/2,19821/14660,19821/14660,0,True,two omissions,1;2;3;4;5;6;9
+25/29,4,19871/14660,19871/14660,0,True,two omissions,1;2;3;4;5;6;9
+51/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+51/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+51/58,7/10,961613/715800,961613/715800,0,True,three omissions,1;2;3;4;5;9
+51/58,1,64471/47720,64471/47720,0,True,two omissions,1;2;3;4;5;6;9
+51/58,3/2,128991/95440,128991/95440,0,True,two omissions,1;2;3;4;5;6;9
+51/58,4,32309/23860,32309/23860,0,True,two omissions,1;2;3;4;5;6;9
+26/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+26/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+26/29,7/10,244961/182040,244961/182040,0,True,three omissions,1;2;3;4;5;9
+26/29,1,81963/60680,81963/60680,0,True,two omissions,1;2;3;4;5;6;9
+26/29,3/2,163971/121360,163971/121360,0,True,two omissions,1;2;3;4;5;6;9
+26/29,4,41049/30340,41049/30340,0,True,two omissions,1;2;3;4;5;6;9
+53/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+53/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+53/58,7/10,998429/740760,998429/740760,0,True,three omissions,1;2;3;4;5;9
+53/58,1,333467/246920,333467/246920,0,True,two omissions,1;2;3;4;5;6;9
+53/58,3/2,667059/493840,667059/493840,0,True,two omissions,1;2;3;4;5;6;9
+53/58,4,166921/123460,166921/123460,0,True,two omissions,1;2;3;4;5;6;9
+27/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+27/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+27/29,7/10,27/20,27/20,0,True,complete group and singleton,1;2;3;4;9
+27/29,1,212/157,212/157,0,True,two omissions,1;2;3;4;5;6;9
+27/29,3/2,8481/6280,8481/6280,0,True,two omissions,1;2;3;4;5;6;9
+27/29,4,4243/3140,4243/3140,0,True,two omissions,1;2;3;4;5;6;9
+55/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+55/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+55/58,7/10,27/20,27/20,0,True,complete group and singleton,1;2;3;4;9
+55/58,1,345051/255560,345051/255560,0,True,two omissions,1;2;3;4;5;6;9
+55/58,3/2,690147/511120,690147/511120,0,True,two omissions,1;2;3;4;5;6;9
+55/58,4,172593/127780,172593/127780,0,True,two omissions,1;2;3;4;5;6;9
+28/29,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+28/29,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+28/29,7/10,27/20,27/20,0,True,complete group and singleton,1;2;3;4;9
+28/29,1,17551/13000,17551/13000,0,True,two omissions,1;2;3;4;5;6;9
+28/29,3/2,35103/26000,35103/26000,0,True,two omissions,1;2;3;4;5;6;9
+28/29,4,8777/6500,8777/6500,0,True,two omissions,1;2;3;4;5;6;9
+57/58,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+57/58,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+57/58,7/10,27/20,27/20,0,True,complete group and singleton,1;2;3;4;9
+57/58,1,357107/264520,357107/264520,0,True,two omissions,1;2;3;4;5;6;9
+57/58,3/2,714219/529040,714219/529040,0,True,two omissions,1;2;3;4;5;6;9
+57/58,4,178561/132260,178561/132260,0,True,two omissions,1;2;3;4;5;6;9
+1,1/4,9/8,9/8,0,True,complete group and singleton,1;2;3;4;9
+1,1/2,5/4,5/4,0,True,complete group and singleton,1;2;3;4;9
+1,7/10,27/20,27/20,0,True,complete group and singleton,1;2;3;4;5;6;9
+1,1,27/20,27/20,0,True,two omissions,1;2;3;4;5;6;9
+1,3/2,27/20,27/20,0,True,two omissions,1;2;3;4;5;6;9
+1,4,27/20,27/20,0,True,two omissions,1;2;3;4;5;6;9
